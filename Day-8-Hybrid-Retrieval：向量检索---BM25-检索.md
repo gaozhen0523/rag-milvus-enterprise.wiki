@@ -2,6 +2,9 @@
 
 # 🗂️ **Day 8（≈3–3.5h）Hybrid Retrieval：向量检索 + BM25 检索**
 
+## 快速恢复仓库
+python -m scripts.init_collection
+python -m scripts.load_test_corpus --file sample.txt
 ---
 
 ## 📌 今日目标
